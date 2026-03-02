@@ -1,0 +1,13 @@
+{
+  "name": "research-skill",
+  "owner": {
+    "name": "Jeremy Giberson"
+  },
+  "plugins": [
+    {
+      "name": "research-skill",
+      "source": "./",
+      "description": "Adds skills and plugins for performing thorough research (code and web) on a given topic or question."
+    }
+  ]
+}

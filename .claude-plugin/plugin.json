@@ -1,0 +1,9 @@
+{
+  "name": "research-skill",
+  "description": "a collection of skills and agents for performing thorough research (code and web) on a given topic or question",
+  "version": "0.0.0",
+  "author": {
+    "name": "Jeremy Giberson"    
+  },
+  "attributions": ["https://github.com/humanlayer/humanlayer"]
+}
