@@ -2,6 +2,9 @@
 
 A Claude Code plugin for performing thorough research (code and web) on a given topic or question.
 
+## Attributions
+Most of these files were lifted and adapted from "https://github.com/humanlayer/humanlayer" for use in agent's if you don't have access to their currently closed preview product.
+
 ## Installation
 
 ```bash
