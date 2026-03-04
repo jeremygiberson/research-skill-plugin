@@ -233,8 +233,7 @@ Then wait for the user's research query.
       ```
    - Add an entry to the table using the format `| [User's Question/Topic] | [research, codebase, relevant-component-names] | [Filename] |`
    
-9.  **Sync and present findings:**
-   - Run `humanlayer thoughts sync` to sync the thoughts directory
+9.  **Present findings:**
    - Present a concise summary of findings to the user
    - Include key file references for easy navigation
    - Ask if they have follow-up questions or need clarification
